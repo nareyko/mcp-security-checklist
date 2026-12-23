@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "arviser-mcp-checklist",
+  "displayName": "Arviser MCP Checklist",
+  "version": "0.1.0",
+  "description": "Reads an MCP server repository or a client MCP configuration, fills in a 36-point security checklist, and cites the evidence it finds. A checklist aid, not a security review.",
+  "author": {
+    "name": "Arviser",
+    "email": "contact@arviser.com",
+    "url": "https://arviser.com/about"
+  },
+  "homepage": "https://arviser.com/guides/mcp-security-checklist",
+  "repository": "https://github.com/nareyko/mcp-security-checklist",
+  "license": "MIT",
+  "keywords": ["mcp", "security", "checklist", "audit", "owasp-mcp-top-10"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/nareyko/mcp-security-checklist",
+  "supportUrl": "https://github.com/nareyko/mcp-security-checklist/issues",
+  "privacyPolicyUrl": "https://arviser.com/privacy"
+}

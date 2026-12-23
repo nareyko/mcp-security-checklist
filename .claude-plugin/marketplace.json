@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "arviser",
+  "description": "Plugins maintained by Arviser. Not affiliated with Anthropic.",
+  "owner": {
+    "name": "Arviser",
+    "email": "contact@arviser.com"
+  },
+  "plugins": [
+    {
+      "name": "arviser-mcp-checklist",
+      "source": "./plugin",
+      "description": "Fills in a 36-point MCP security checklist and cites the evidence it finds. A checklist aid, not a security review.",
+      "category": "security"
+    }
+  ]
+}
