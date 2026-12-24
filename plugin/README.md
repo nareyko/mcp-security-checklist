@@ -86,6 +86,15 @@ A secret stored in one of these places would be shown. So would a secret that is
 
 If a report shows what looks like a real flaw in someone else's server, tell the maintainer in private first.
 
+## Tested
+
+On 23 December 2026, with Claude Code 2.1.346 on Linux:
+
+- The two install commands above worked from GitHub. Plugin version 0.1.0 was listed as enabled.
+- One audit run on a small made-up server gave a report with all 36 checks. It found the three planted flaws. It flagged the literal key in the client config and did not print its value. This run used a fresh clone of the repository, loaded with `--plugin-dir`, not the installed copy.
+
+Not tested: claude.ai chat, Cowork, macOS, Windows and large real servers.
+
 ## Troubleshooting
 
 - **No report file:** the write was refused. The report is in the reply as text.

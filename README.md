@@ -49,9 +49,14 @@ Limits:
 - Text in the audited files can try to influence the model. The plugin treats it as data, but this can fail.
 - Use a redacted copy of your client config. The plugin tries not to print secrets, but this is not guaranteed.
 
-Tried only in four Claude Code runs, from a local copy. The search patterns and rules for secrets changed after those
-runs. The patterns were then tested on their own, on made-up configs, not in a full run.
-Not tested: install from GitHub, claude.ai chat, Cowork, macOS and Windows.
+Tested on 23 December 2026 with Claude Code 2.1.346 on Linux:
+
+- The two install commands above worked from GitHub. Plugin version 0.1.0 was listed as enabled.
+- One audit run on a small made-up server gave a report with all 36 checks. It found the three planted flaws. It
+  flagged the literal key in the client config and did not print its value. This run used a fresh clone of this
+  repository, loaded with `--plugin-dir`, not the installed copy.
+
+Not tested: claude.ai chat, Cowork, macOS, Windows and large real servers.
 
 More detail is in [plugin/README.md](plugin/README.md). For a review done by people, see
 [MCP server security review](https://arviser.com/ai-security/mcp-servers).
